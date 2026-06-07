@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AiPoweredBlog.UIWEB/AiPoweredBlog.WebApi.csproj" />
+  <Project Path="AiPoweredBlog.WebUI/AiPoweredBlog.WebUI.csproj" Id="d76061ad-a011-4c4f-8174-1e197b896579" />
+</Solution>
